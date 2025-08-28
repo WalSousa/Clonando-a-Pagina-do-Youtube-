@@ -1,0 +1,146 @@
+
+  /* Reset básico */
+.body {
+  height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #0f0f0f;
+    background: #519f24;
+  
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+   
+}
+header .left, header .center, header .right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left img {
+    margin-right: 8px;
+}
+.center input {
+    height: 20px;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 300px;
+}
+.right img {
+    margin-left: 8px;
+}
+
+/* Layout principal */
+.container {
+    display: flex;
+    align-items: flex-start;
+    padding: 20px;
+    width: 85%;
+    gap: 16px;
+}
+.container > section {
+    flex: 2;
+}
+.left{
+   
+     height: 100%;
+  max-width: 40rem;
+  
+}
+
+/* Player */
+.player {
+    width: 90%;
+    margin-bottom: 11px;
+}
+.player img, .player iframe {
+    width: 100%;
+    border-radius: 8px;
+    background: #000;
+}
+
+/* Informações do vídeo */
+.video-info h1 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.video-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.video-actions button {
+    padding: 10px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.video-actions button.subscribe {
+    background: red;
+    color: #fff;
+    font-weight: bold;
+}
+.video-actions button:hover {
+    background: #ddd;
+}
+.desc {
+    font-size: 20px;
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+
+    width: 200px;
+    display:flex;
+    flex-direction: column;
+    padding-right: 8px;
+    gap: 1px;
+    max-height: 80vh;
+   
+}
+.side-video {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+.side-video .thumb {
+    width: 120px;
+    height: 80px;
+    background: #ccc;
+    border-radius: 8px;
+    margin-right: 16px;
+}
+.side-video .info h4 {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+}
+.side-video .info span {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        max-height: none;
+    }
+    .side-video {
+        flex-direction: column;
+        width: 160px;
+    }
+}
